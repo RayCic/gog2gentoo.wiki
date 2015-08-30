@@ -1,4 +1,4 @@
-[[games-action]]
+[[games-action|Ported games: games-action category]]
 
 [[games-puzzle]]
 
