@@ -1,6 +1,6 @@
 [[games-action|Ported games: "games‐action" category]]
 
-[[games-puzzle]]
+[[games-puzzle|Ported games: "games‐puzzle" category]]
 
 [[games-rpg]]
 
