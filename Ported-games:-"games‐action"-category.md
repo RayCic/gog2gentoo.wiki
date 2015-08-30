@@ -1,3 +1,3 @@
-[[gog-brutal-legend]]
+[[gog‐brutal­­­­­­­‐legend­­]]
 
 [[gog-mark-of-the-ninja]]
