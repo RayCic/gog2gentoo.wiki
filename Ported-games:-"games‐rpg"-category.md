@@ -6,6 +6,4 @@
 
 [[gog‐broken‐sword‐5‐tsc]]
 
-[[gog‐grim‐fandango]]
-
 [[gog‐witcher2]]
