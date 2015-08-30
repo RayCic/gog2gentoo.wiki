@@ -1,6 +1,0 @@
-Purpose of gog2gentoo (means "GOG to Gentoo") project is to create Gentoo Linux compatible overlay containing high quality installation scripts (ebuilds) for GNU/Linux compatible games from on-line store [GOG](https://www.gog.com).
-
-Purpose of this wiki is to document development process and to provide some user documentation.
-
-
-[[Ported games|Ported games: category list]]
