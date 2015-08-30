@@ -4,4 +4,4 @@
 
 [[games-rpg|Ported games: "games‐rpg" category]]
 
-[[games-strategy]]
+[[games-strategy|Ported games: "games‐strategy" category]]
