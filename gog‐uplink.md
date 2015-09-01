@@ -1,6 +1,6 @@
 # Uplink: Hacker Elite
 
-Notes:
+**Notes:**
 
 1. Nicely programmed game - almost all problems lead to nice debug report instead of crash
 
