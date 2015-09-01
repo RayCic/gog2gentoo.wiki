@@ -9,3 +9,17 @@
 2. Create empty directory in this place
 
 3. Run: `PORTAGE_TMPDIR="/path/to/created/directory" emerge gog‐witcher2`
+
+
+
+**Notes:**
+
+1. Some people claim that Windows version of game under [[WINE|https://www.winehq.org/]] perform much better, so if you have performance issues you may try.
+
+2. Game designed quite good - many problems was solved thanks to debug output
+
+3. Hardest things:
+
+    1. one more time - game is **HUGE**, it really slowed down ebuild creation process
+
+    2. find out what causes black screen when start game (answer: absence of flag 'threads' in 'media-libs/libsdl2' package)
