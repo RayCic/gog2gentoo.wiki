@@ -2,7 +2,7 @@
 
 **Important!** To play full version of the game you need [[serial key]]
 
-**Notices:**
+**Notes:**
 
 1. Game not as friendly as Uplink for debugging
 
