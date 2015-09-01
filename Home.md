@@ -7,6 +7,8 @@ Purpose of this wiki is to document development process and to provide some user
 
 Currently porting: [[gog‐grim‐fandango]]
 
+[[Troubleshooting]]
+
 [[Plan]]
 
 [[To Do]]
