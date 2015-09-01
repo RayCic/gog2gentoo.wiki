@@ -1,1 +1,11 @@
-.
+# The Witcher 2: Assassins Of Kings - Enhanced Edition
+
+**WARNING!** Game's size is **HUGE**! After installation total size of all related to game files may take ~65GiB (installation file + package file + installed game itself). On slow CPU and/or HDD it can take hours to install.
+
+**WARNING!** If game's installation fail with message: _There is NOT at least 28 GiB disk space at..._, then you must do following:
+
+1. Find on your storage place with 28GiB of free space
+
+2. Create empty directory in this place
+
+3. Run: `PORTAGE_TMPDIR="/path/to/created/directory" emerge gog‐witcher2`
