@@ -16,4 +16,12 @@ Easiest way:
 
 Hard way:
 
-    TO-DO
+1. install 'games-util/lgogdownloader': `emerge games-util/lgogdownloader"`
+
+2. go to safe directory
+
+3. run: `lgogdownloader --download  --exclude all --save-serials`
+
+4. enter login information
+
+You will get all Your serial keys at once.
